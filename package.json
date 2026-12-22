@@ -33,16 +33,16 @@
     "test": "npm run lint && node --test"
   },
   "dependencies": {
-    "commander": "^14.0.3",
+    "commander": "^15.0.0",
     "prompts": "^2.4.2",
     "ws": "^8.21.3"
   },
   "devDependencies": {
-    "@electerious/eslint-config": "^6.0.0",
+    "@electerious/eslint-config": "^6.0.1",
     "@electerious/prettier-config": "^5.0.0",
-    "eslint": "^10.8.1",
+    "eslint": "^10.17.0",
     "get-port": "^7.2.0",
-    "prettier": "^3.9.6"
+    "prettier": "^3.10.3"
   },
   "engines": {
     "node": ">=24.15.0"

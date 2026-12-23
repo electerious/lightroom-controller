@@ -2,8 +2,8 @@ import createHttpServer from '../src/server.js'
 import createSocket from '../src/socket.js'
 import { loadEnv } from './utils/load-env.js'
 
-export const run = async (options = {}, overrides = {}) => {
-  loadEnv(options.config)
+export const run = async ({ config, overrides = {} } = {}) => {
+  loadEnv(config)
 
   const wsUrl = process.env.LIGHTROOM_WS_URL || 'ws://127.0.0.1:7682'
   const port = process.env.PORT || 3000

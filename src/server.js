@@ -49,11 +49,7 @@ const createHttpServer = (port) => (socket) => {
       }
 
       const answer = await socket.send(parameters, message)
-      if (!answer.success) {
-        return internalServerError(response, answer)
-      }
-
-      return ok(response, answer)
+      return answer.success ? ok(response, answer) : internalServerError(response, answer)
     } catch (error) {
       return internalServerError(response, error)
     }

@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- Updated Commander to 15.0.0, `@electerious/eslint-config` to 6.0.1, ESLint to 10.17.0, and Prettier to 3.10.3
+- Updated Commander to 15.0.0, `@electerious/eslint-config` to 7.0.0, `@electerious/prettier-config` to 6.0.0, ESLint to 10.17.0, and Prettier to 3.10.3
 
 ## [2.0.0] - 2026-10-04
 
